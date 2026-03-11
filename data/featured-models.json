@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1",
+    "name": "LED Lamp 001",
+    "makerworld_url": "https://makerworld.com/en/models/13717-led-lamp-001",
+    "category": "Home Decor",
+    "estimated_weight": 150
+  },
+  {
+    "id": "2",
+    "name": "Wireless Mouse 002",
+    "makerworld_url": "https://makerworld.com/en/models/13716-wireless-mouse-002",
+    "category": "Electronics",
+    "estimated_weight": 120
+  },
+  {
+    "id": "3",
+    "name": "Marble Run 003",
+    "makerworld_url": "https://makerworld.com/en/models/14265-marble-run-003",
+    "category": "Toys",
+    "estimated_weight": 300
+  },
+  {
+    "id": "4",
+    "name": "Engine Model 005",
+    "makerworld_url": "https://makerworld.com/en/models/14267-engine-model-005",
+    "category": "Hobbies",
+    "estimated_weight": 250
+  },
+  {
+    "id": "5",
+    "name": "Desk Organizer",
+    "makerworld_url": "https://makerworld.com/en/models/example-desk-organizer",
+    "category": "Office",
+    "estimated_weight": 180
+  },
+  {
+    "id": "6",
+    "name": "Phone Stand",
+    "makerworld_url": "https://makerworld.com/en/models/example-phone-stand",
+    "category": "Accessories",
+    "estimated_weight": 40
+  },
+  {
+    "id": "7",
+    "name": "Flower Pot",
+    "makerworld_url": "https://makerworld.com/en/models/example-flower-pot",
+    "category": "Home Decor",
+    "estimated_weight": 200
+  },
+  {
+    "id": "8",
+    "name": "Cable Holder",
+    "makerworld_url": "https://makerworld.com/en/models/example-cable-holder",
+    "category": "Accessories",
+    "estimated_weight": 30
+  },
+  {
+    "id": "9",
+    "name": "Keychain Custom",
+    "makerworld_url": "https://makerworld.com/en/models/example-keychain",
+    "category": "Accessories",
+    "estimated_weight": 20
+  }
+]
